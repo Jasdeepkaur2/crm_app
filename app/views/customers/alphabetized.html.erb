@@ -1,0 +1,10 @@
+<h1>Alphabetized Customers</h1>
+
+<%= link_to "All Customers", "/" %> |
+<%= link_to "Missing Emails", "/customers/missing_email" %>
+
+<hr>
+
+<% @customers.each do |customer| %>
+  <%= render customer %>
+<% end %>

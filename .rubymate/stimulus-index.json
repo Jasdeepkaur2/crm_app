@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "indexedAt": 1773820330891,
+  "controllers": {
+    "hello": {
+      "filePath": "/Users/jasdeepkaur/crm_app/app/javascript/controllers/hello_controller.js",
+      "targets": [],
+      "values": [],
+      "outlets": [],
+      "actions": [],
+      "classes": [],
+      "mtime": 1773819747069.439
+    }
+  }
+}
